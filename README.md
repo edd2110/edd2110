@@ -15,7 +15,7 @@ What started as UI/UX curiosity quickly snowballed into a full-stack obsession:
 *   **The Next Frontier:** Naturally, Machine Learning became my next obvious path to make products smarter.
 
 > [!TIP]
-> This unique intersection of creative vision and technical execution allowed me to evolve from a Digital Creative Director to a Tech Director, and ultimately to my current role as the **CTO for major advertising agencies**. 
+> This unique intersection of creative vision and technical execution allowed me to evolve from a Digital Creative Director to a Tech Director. 
 
 
 _I don't just write code; I build products that look great and work flawlessly._
